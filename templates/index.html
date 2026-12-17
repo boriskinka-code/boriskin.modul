@@ -66,59 +66,29 @@
     <!-- ===== ЧАСТЬ СТУДЕНТА: НАЧАЛО ===== -->
     <section class="card" id="training-block">
         <h2>Обучение модели</h2>
-     <section class="card" id="training-block">
 
-    <h2>Обучение модели</h2>
+        <button id="train-btn" type="button">Запустить дообучение</button>
 
-    <button id="train-btn" type="button">
+        <p id="training-status">Модель готова к обучению</p>
 
-        Запустить дообучение
+        <h3>Журнал обучения</h3>
 
-    </button>
-
-    <p id="training-status">
-
-        Модель готова к обучению
-
-    </p>
-
-    <h3>Журнал обучения</h3>
-
-    <table>
-
-        <thead>
-
-            <tr>
-
-                <th>Дата</th>
-
-                <th>Версия</th>
-
-                <th>Статус</th>
-
-                <th>Inertia</th>
-
-                <th>Silhouette</th>
-
-            </tr>
-
-        </thead>
-
-        <tbody id="training-logs">
-
-            <tr>
-
-                <td colspan="5">Загрузка...</td>
-
-            </tr>
-
-        </tbody>
-
-    </table>
-
-</section>
-
-   
+        <table id="training-logs-table">
+            <thead>
+                <tr>
+                    <th>Дата</th>
+                    <th>Версия</th>
+                    <th>Статус</th>
+                    <th>Inertia</th>
+                    <th>Silhouette</th>
+                </tr>
+            </thead>
+            <tbody id="training-logs">
+                <tr>
+                    <td colspan="5">Загрузка...</td>
+                </tr>
+            </tbody>
+        </table>
     </section>
     <!-- ===== ЧАСТЬ СТУДЕНТА: КОНЕЦ ===== -->
 

@@ -62,4 +62,53 @@ button:hover { background: #3d7cc9; }
 
 /* ===== ЧАСТЬ СТУДЕНТА: НАЧАЛО ===== */
 
+#training-block h3 {
+    margin: 1.25rem 0 .5rem;
+    font-size: 1rem;
+}
+
+#train-btn {
+    padding: .45rem 1rem;
+    font-size: .95rem;
+}
+
+#train-btn:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+#training-status {
+    min-height: 1.2rem;
+    margin: .75rem 0;
+    font-weight: 500;
+}
+
+#training-logs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+}
+
+#training-logs-table th,
+#training-logs-table td {
+    border: 1px solid #e2e8f0;
+    padding: .4rem .5rem;
+    text-align: left;
+    vertical-align: top;
+}
+
+#training-logs-table th {
+    background: #eef2f7;
+    font-weight: 600;
+}
+
+#training-logs-table tbody tr:nth-child(even) {
+    background: #fafbfc;
+}
+
+#training-logs-table td[colspan] {
+    text-align: center;
+    color: #6b7280;
+}
+
 /* ===== ЧАСТЬ СТУДЕНТА: КОНЕЦ ===== */
